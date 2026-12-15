@@ -5,7 +5,6 @@ repository: "https://github.com/surfstudio/flutter-bottom-sheet"
 issue_tracker: "https://github.com/surfstudio/flutter-bottom-sheet/issues"
 
 dependencies:
-  bottom_inset_observer: ^3.1.0
   flutter:
     sdk: flutter
 

@@ -1,4 +1,6 @@
-import 'package:bottom_inset_observer/bottom_inset_observer.dart';
+import 'dart:ui' show FlutterView;
+
+import 'package:bottom_sheet/src/widgets/bottom_inset_observer.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Widget that calls [handler] when viewInsets.bottom changes.
@@ -17,12 +19,22 @@ class ChangeInsetsDetector extends StatefulWidget {
 }
 
 class _ChangeInsetsDetectorState extends State<ChangeInsetsDetector> {
-  final BottomInsetObserver _insetObserver = BottomInsetObserver();
+  BottomInsetObserver? _insetObserver;
+  FlutterView? _view;
 
   @override
-  void initState() {
-    super.initState();
-    _insetObserver.addListener(_insetChangeHandler);
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+
+    final view = View.of(context);
+
+    if (_view == view) return;
+
+    _insetObserver?.dispose();
+    _view = view;
+
+    _insetObserver = BottomInsetObserver(view)
+      ..addListener(_insetChangeHandler);
   }
 
   void _insetChangeHandler(BottomInsetChanges change) {
@@ -31,7 +43,7 @@ class _ChangeInsetsDetectorState extends State<ChangeInsetsDetector> {
 
   @override
   void dispose() {
-    _insetObserver.dispose();
+    _insetObserver?.dispose();
     super.dispose();
   }
 
