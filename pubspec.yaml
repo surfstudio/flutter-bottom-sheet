@@ -12,7 +12,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  surf_lint_rules: ^3.0.0
+  surf_lint_rules: ^4.0.0
 
 environment:
   sdk: ">=3.0.0 <5.0.0"

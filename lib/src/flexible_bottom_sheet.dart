@@ -328,7 +328,7 @@ class _FlexibleBottomSheetState<T> extends State<FlexibleBottomSheet<T>> {
   Widget build(BuildContext context) {
     final bottomSheetThemeBackground =
         Theme.of(context).bottomSheetTheme.backgroundColor;
-    final colorSchemeBackground = Theme.of(context).colorScheme.background;
+    final colorSchemeBackground = Theme.of(context).colorScheme.surface;
 
     final bottomSheetColor = widget.bottomSheetColor ??
         bottomSheetThemeBackground ??
@@ -533,7 +533,7 @@ class _ContentState extends State<_Content> {
       child: DecoratedBox(
         decoration: widget.decoration ?? const BoxDecoration(),
         child: CustomScrollView(
-          cacheExtent: widget.cacheExtent,
+          scrollCacheExtent: ScrollCacheExtent.pixels(widget.cacheExtent),
           key: _contentKey,
           controller: widget.scrollController,
           slivers: <Widget>[
