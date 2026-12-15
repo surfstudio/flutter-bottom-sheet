@@ -14,7 +14,7 @@
 
 // ignore_for_file: format-comment
 import 'package:bottom_sheet/src/flexible_bottom_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const Duration _bottomSheetEnterDuration = Duration(milliseconds: 250);
 const Duration _bottomSheetExitDuration = Duration(milliseconds: 200);

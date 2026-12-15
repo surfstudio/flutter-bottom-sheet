@@ -13,6 +13,7 @@ dependencies:
   flutter:
     sdk: flutter
 
+  material_ui: any
 dev_dependencies:
   surf_lint_rules: ^3.0.0
 

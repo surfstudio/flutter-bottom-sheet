@@ -5,17 +5,17 @@ repository: "https://github.com/surfstudio/flutter-bottom-sheet"
 issue_tracker: "https://github.com/surfstudio/flutter-bottom-sheet/issues"
 
 dependencies:
-  bottom_inset_observer: ^3.1.0
   flutter:
     sdk: flutter
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  surf_lint_rules: ^3.0.0
+  surf_lint_rules: ^4.0.0
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ">=3.0.0 <5.0.0"
   flutter: ">=3.0.0"
 
 flutter:
