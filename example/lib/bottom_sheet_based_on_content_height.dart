@@ -1,5 +1,5 @@
 import 'package:bottom_sheet/bottom_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _rabbitImagePath = 'assets/images/rabbit.jpg';
 const _deerImagePath = 'assets/images/deer.jpg';

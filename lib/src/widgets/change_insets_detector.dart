@@ -1,5 +1,5 @@
 import 'package:bottom_inset_observer/bottom_inset_observer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Widget that calls [handler] when viewInsets.bottom changes.
 class ChangeInsetsDetector extends StatefulWidget {

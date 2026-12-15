@@ -1,5 +1,5 @@
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// For websites to work on the web and desktop
 class ScrollBehaviorInWeb extends MaterialScrollBehavior {
